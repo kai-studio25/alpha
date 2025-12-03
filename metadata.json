@@ -1,0 +1,8 @@
+{
+  "name": "AlphaVantage Pro",
+  "description": "A world-class institutional grade asset management terminal featuring AI-powered portfolio analysis, real-time market simulation, and automated holdings extraction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
